@@ -28,7 +28,7 @@ lpips==0.1.4
 colorspacious==1.1.2
 
 # Configuration and Utilities
-hydra-core==1.3.2
+hydra-core==1.3.8
 omegaconf==2.3.0
 einops==0.8.0
 tqdm==4.65.2
