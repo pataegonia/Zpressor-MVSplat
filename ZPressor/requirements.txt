@@ -31,7 +31,7 @@ colorspacious==1.1.2
 hydra-core==1.3.2
 omegaconf==2.3.0
 einops==0.8.0
-tqdm==4.65.2
+tqdm==4.66.3
 pyyaml==6.0.2
 dacite==1.8.1
 jaxtyping==0.2.34
